@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Iza Prates Beauty | Esmalteria e sobrancelhas em Atibaia</title>
+<meta name="description" content="Esmalteria, design de sobrancelhas e beleza em Alvinópolis, Atibaia. Marque seu horário pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Great+Vibes&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#2b1417;--cobre:#c4825f;--cobre-c:#e6b79c;--rose:#f4d6d0;--blush:#fcf1ee;--cobre-t:#8a4e32;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Karla,sans-serif;font-size:17px;line-height:1.55;color:var(--cacau);background:var(--blush);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:'Gilda Display',serif;font-weight:400;line-height:1.05}
+.wrap{padding:0 var(--m);max-width:1180px;margin:0 auto;position:relative}
+/* fio de cobre */
+.fio{position:relative}
+.fio::before{content:"";position:absolute;left:9px;top:0;bottom:0;width:1px;background:linear-gradient(var(--cobre),var(--cobre-c));opacity:.8}
+.sec{padding:64px 0;position:relative}
+.num{display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--cobre-t);margin-bottom:18px}
+.num i{width:19px;height:19px;border-radius:50%;border:1px solid var(--cobre);background:var(--blush);display:block;flex:none;position:relative;left:-9.5px;margin-right:-9.5px}
+.num i::after{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--cobre)}
+.sec .in{padding-left:36px}
+.dark{background:var(--cacau);color:var(--blush)}
+.dark .num{color:var(--cobre-c)}
+.dark .num i{background:var(--cacau)}
+.rosa{background:var(--rose)}
+.rosa .num i{background:var(--rose)}
+h2{font-size:clamp(34px,8.5vw,56px);margin-bottom:16px}
+.btn{display:inline-block;padding:16px 26px;background:var(--cobre-c);color:var(--cacau);font-weight:700;text-decoration:none;letter-spacing:.04em;border-radius:2px}
+.btn.o{background:transparent;color:var(--blush);border:1px solid var(--cobre-c)}
+.btn.d{background:var(--cacau);color:var(--blush)}
+/* topo */
+.topo{background:var(--cacau);color:var(--blush);display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto{aspect-ratio:4/4.3;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--m) 52px 56px;position:relative}
+.topo .tx::before{content:"";position:absolute;left:29px;top:0;bottom:0;width:1px;background:var(--cobre-c)}
+.topo .tx::after{content:"";position:absolute;left:24px;top:40px;width:11px;height:11px;border-radius:50%;background:var(--cobre-c)}
+.wm{font-family:'Great Vibes',cursive;font-size:30px;color:var(--cobre-c);line-height:1;margin-bottom:12px}
+.topo h1{font-size:clamp(40px,11vw,76px);margin-bottom:18px}
+.topo p{color:#e9d3cb;max-width:34ch;margin-bottom:26px}
+.bt{display:flex;flex-wrap:wrap;gap:12px}
+@media(min-width:860px){.topo{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:min(100vh,820px)}.topo .foto{order:2;aspect-ratio:auto}.topo .tx{display:flex;flex-direction:column;justify-content:center;padding:60px 60px 60px max(80px,calc((100vw - 1180px)/2 + 56px))}.topo .tx::before{left:max(53px,calc((100vw - 1180px)/2 + 29px))}.topo .tx::after{left:max(48px,calc((100vw - 1180px)/2 + 24px))}}
+.faixa{background:var(--cobre-c);color:var(--cacau);padding:18px var(--m);display:flex;justify-content:center;gap:10px 28px;flex-wrap:wrap;font-weight:700;letter-spacing:.06em;text-align:center}
+.faixa b{font-family:'Gilda Display',serif;font-size:26px;font-weight:400;letter-spacing:0}
+/* vitrine */
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:28px}
+.card{background:var(--blush);border:1px solid var(--cobre-c);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:1/1;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover}
+.card .t{padding:20px 20px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:28px}
+.card p{font-size:16px;color:#5a3a36}
+.card a{margin-top:auto;align-self:flex-start;font-weight:700;text-decoration:none;color:var(--cacau);border-bottom:2px solid var(--cobre);padding:6px 0}
+@media(min-width:760px){.cards{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card:nth-child(4){grid-column:2/span 2}.card:nth-child(5){grid-column:4/span 2}}
+/* casa */
+.casa{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.casa .logo{background:var(--rose);padding:14px}
+.casa blockquote{font-family:'Gilda Display',serif;font-size:clamp(26px,6.4vw,40px);line-height:1.18}
+.casa small{display:block;margin-top:14px;font-family:Karla;font-size:15px;color:var(--cobre-c);letter-spacing:.04em}
+@media(min-width:860px){.casa{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:56px}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px}
+.gal .pic{aspect-ratio:1/1}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal .g{grid-column:1/-1}.gal .g .pic{aspect-ratio:16/10}
+@media(min-width:860px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .g{grid-column:span 2}.gal .g .pic{aspect-ratio:2/1}}
+/* depoimentos */
+.deps{display:grid;gap:20px;margin-top:26px;grid-template-columns:minmax(0,1fr)}
+.dep{background:var(--blush);padding:26px 24px;border-top:3px solid var(--cobre)}
+.dep p{font-family:'Gilda Display',serif;font-size:21px;line-height:1.3;margin-bottom:16px}
+.dep span{font-size:14px;letter-spacing:.06em;color:var(--cobre-t);font-weight:700}
+@media(min-width:860px){.deps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+form[data-pedido]{margin-top:24px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:20px}
+legend{font-family:'Gilda Display',serif;font-size:26px;margin-bottom:12px}
+fieldset label{display:block;padding:16px 18px;border:1px solid var(--cobre-c);cursor:pointer;color:var(--blush)}
+fieldset input{accent-color:var(--cobre-c);margin-right:12px;width:18px;height:18px;vertical-align:-3px}
+fieldset label:has(input[type=checkbox]:checked){background:var(--cobre-c);color:var(--cacau);font-weight:700}
+fieldset label:has(:focus-visible){outline:2px solid var(--blush);outline-offset:2px}
+form>label{display:block;margin-bottom:8px}
+form input[type=text]{width:100%;padding:15px;border:1px solid var(--cobre-c);background:transparent;color:var(--blush);font:inherit;margin-bottom:18px;border-radius:0}
+form input[type=text]::placeholder{color:#c9aaa2}
+[data-msg]{padding:16px;background:rgba(244,214,208,.1);border-left:2px solid var(--cobre-c);margin-bottom:20px;font-size:16px;color:#f1dcd5}
+/* duvidas */
+details{border-bottom:1px solid var(--cobre);padding:18px 0}
+summary{font-family:'Gilda Display',serif;font-size:23px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--cobre-t)}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:10px;max-width:60ch}
+/* horario */
+.hor{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.hor table{width:100%;border-collapse:collapse}
+.hor td{padding:11px 0;border-bottom:1px solid #6b3f3a}
+.hor td:last-child{text-align:right}
+.hor address{font-style:normal;margin:10px 0 22px;font-size:19px}
+@media(min-width:860px){.hor{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}}
+footer{background:var(--cacau);color:#c9aaa2;padding:26px var(--m) 110px;font-size:14px;text-align:center;border-top:1px solid #4a2a2c}
+.fixo{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.fixo.on{transform:none}
+@media(min-width:860px){.fixo{display:none}footer{padding-bottom:26px}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="foto"><img src="img/hero.jpg" width="1400" height="1500" alt="Unhas feitas no Iza Prates Beauty" fetchpriority="high"></div>
+  <div class="tx">
+    <div class="wm" data-abre="0">Iza Prates</div>
+    <h1 data-abre="1">Esmalteria e sobrancelhas em Atibaia</h1>
+    <p data-abre="2">Unhas em gel, nail art e design de sobrancelhas no Alvinópolis. Marque seu horário pelo WhatsApp.</p>
+    <div class="bt" data-abre="3">
+      <a data-btn class="btn" href="https://wa.me/5511967689098?text=Oi!%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar horário</a>
+      <a data-btn class="btn o" href="#servicos">Ver trabalhos</a>
+    </div>
+  </div>
+</header>
+<div class="faixa"><b>4,9</b><span>nota no Google</span><span>·</span><span>140 avaliações de clientes</span></div>
+
+<main class="fio">
+<section class="sec" id="servicos"><div class="wrap"><div class="in">
+  <div class="num" data-entra="sobe"><i></i>01 · O que a gente faz</div>
+  <h2>Do esmalte ao olhar</h2>
+  <p style="max-width:52ch">Cada trabalho abaixo saiu do salão. Toque em marcar e a mensagem já vai pronta.</p>
+  <div class="cards">
+    <article class="card"><div class="pic"><img src="img/vinho.jpg" width="1200" height="1200" loading="lazy" alt="Unhas curtas com esmalte vinho em gel"></div><div class="t"><h3>Esmaltação em gel</h3><p>Cor cheia, brilho e acabamento limpo, do nude ao vinho.</p><a href="https://wa.me/5511967689098?text=Oi!%20Vim%20pelo%20site%20e%20quero%20marcar%20esmalta%C3%A7%C3%A3o%20em%20gel." target="_blank" rel="noopener">Marcar este</a></div></article>
+    <article class="card"><div class="pic"><img src="img/ouro.jpg" width="1076" height="1076" loading="lazy" alt="Unhas pretas e nude com fio dourado"></div><div class="t"><h3>Nail art</h3><p>Contornos finos em dourado e combinações de cor que chamam atenção.</p><a href="https://wa.me/5511967689098?text=Oi!%20Vim%20pelo%20site%20e%20quero%20marcar%20nail%20art." target="_blank" rel="noopener">Marcar este</a></div></article>
+    <article class="card"><div class="pic"><img src="img/lilas.jpg" width="1200" height="1200" loading="lazy" alt="Unhas lilás com francesinha e cristais"></div><div class="t"><h3>Francesinha e cristais</h3><p>Lilás suave, ponta branca e pedrinhas para o dia a dia ou para a festa.</p><a href="https://wa.me/5511967689098?text=Oi!%20Vim%20pelo%20site%20e%20quero%20marcar%20francesinha%20com%20cristais." target="_blank" rel="noopener">Marcar este</a></div></article>
+    <article class="card"><div class="pic"><img src="img/sobrancelha.jpg" width="1080" height="1080" loading="lazy" alt="Sobrancelha antes e depois do design"></div><div class="t"><h3>Design de sobrancelhas</h3><p>Antes e depois: fio a fio, com desenho que acompanha o rosto.</p><a href="https://wa.me/5511967689098?text=Oi!%20Vim%20pelo%20site%20e%20quero%20marcar%20design%20de%20sobrancelhas." target="_blank" rel="noopener">Marcar este</a></div></article>
+    <article class="card"><div class="pic"><img src="img/oliva.jpg" width="960" height="1000" loading="lazy" alt="Unhas verde oliva com folha dourada"></div><div class="t"><h3>Detalhes com folha</h3><p>Verde oliva com folhinhas douradas, um jeito discreto de caprichar.</p><a href="https://wa.me/5511967689098?text=Oi!%20Vim%20pelo%20site%20e%20quero%20marcar%20unhas%20com%20detalhes." target="_blank" rel="noopener">Marcar este</a></div></article>
+  </div>
+</div></div></section>
+
+<section class="sec dark"><div class="wrap"><div class="in casa">
+  <div data-entra="foto"><div class="pic logo"><img src="img/logo.jpg" width="1280" height="853" loading="lazy" alt="Logo Iza Prates, esmalteria e sobrancelhas"></div></div>
+  <div>
+    <div class="num"><i></i>02 · O salão</div>
+    <blockquote data-palavras>O ambiente é acolhedor, a equipe super atenciosa e profissional, sempre saio satisfeita e renovada.</blockquote>
+    <small>Fernanda L., cliente, no Google</small>
+  </div>
+</div></div></section>
+
+<section class="sec"><div class="wrap"><div class="in">
+  <div class="num"><i></i>03 · Galeria</div>
+  <h2>Feito aqui, mão por mão</h2>
+  <div class="gal">
+    <div class="g" data-entra="foto"><div class="pic"><img src="img/hero2.jpg" width="1600" height="1000" loading="lazy" alt="Unhas em gel sobre renda branca"></div></div>
+    <div data-entra="foto"><div class="pic"><img src="img/ouro-detalhe.jpg" width="640" height="640" loading="lazy" alt="Detalhe do fio dourado na unha"></div></div>
+    <div data-entra="foto"><div class="pic"><img src="img/cristais.jpg" width="800" height="800" loading="lazy" alt="Detalhe de cristais na francesinha"></div></div>
+    <div data-entra="foto"><div class="pic"><img src="img/vinho2.jpg" width="1200" height="1200" loading="lazy" alt="Unhas com fio dourado sobre tule"></div></div>
+    <div data-entra="foto"><div class="pic"><img src="img/oliva.jpg" width="960" height="1000" loading="lazy" alt="Esmalte verde oliva com folha dourada"></div></div>
+  </div>
+</div></div></section>
+
+<section class="sec rosa"><div class="wrap"><div class="in">
+  <div class="num"><i></i>04 · Quem deu 5 estrelas</div>
+  <h2>O que as clientes contam</h2>
+  <div class="deps">
+    <figure class="dep" data-entra="sobe"><p>Gosto muito de frequentar este salão! O ambiente é acolhedor, a equipe super atenciosa e profissional, sempre saio satisfeita e renovada. Recomendo de olhos fechados!</p><span>FERNANDA L. · NO GOOGLE</span></figure>
+    <figure class="dep"><p>Lugar aconchegante! Fui atendida pela cabelereira Edna com muito carinho. Excelente profissional, muito atenciosa!!!! Me senti mimada pelo atendimento sensacional que recebi e com auto estima elevada. Super indico.</p><span>KELLY O. · NO GOOGLE</span></figure>
+    <figure class="dep"><p>Realizei meu dia de noiva neste salão com as minhas madrinhas e mães e foi tudo perfeito! Equipe extremamente comprometida, eficiente e muito gentil, fizeram me sentir super à vontade e calma.</p><span>LETICIA A. · NO GOOGLE</span></figure>
+    <figure class="dep"><p>Recomendo!!! Ambiente aconchegante, local com ótima energia, profissionais atenciosos e atendimento maravilhoso.</p><span>SILMARA S. · NO GOOGLE</span></figure>
+  </div>
+</div></div></section>
+
+<section class="sec dark" id="pedido"><div class="wrap"><div class="in">
+  <div class="num"><i></i>05 · Monte o seu horário</div>
+  <h2>Escolha e mande no WhatsApp</h2>
+  <form data-pedido="5511967689098" data-oi="Oi, Iza! Vim pelo site e quero" data-verbo="marcar" data-vazio="marcar um horário" data-fim="Quais horários você tem livres?">
+    <fieldset><legend>O que você quer fazer?</legend>
+      <label><input type="checkbox" value="esmaltação em gel" checked>Esmaltação em gel</label>
+      <label><input type="checkbox" value="nail art">Nail art</label>
+      <label><input type="checkbox" value="design de sobrancelhas">Design de sobrancelhas</label>
+      <label><input type="checkbox" value="cabelo">Cabelo</label>
+      <label><input type="checkbox" value="maquiagem e penteado">Maquiagem e penteado</label>
+    </fieldset>
+    <label for="det">Algum detalhe? (opcional)</label>
+    <input id="det" type="text" maxlength="160" placeholder="Dia preferido, ocasião, referência">
+    <p data-msg aria-live="polite">Oi, Iza! Vim pelo site e quero marcar esmaltação em gel.</p>
+    <a data-btn data-envia class="btn" href="https://wa.me/5511967689098" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+</div></div></section>
+
+<section class="sec"><div class="wrap"><div class="in">
+  <div class="num"><i></i>06 · Dúvidas</div>
+  <h2>Antes de marcar</h2>
+  <details><summary>Como marco um horário?</summary><p>Pelo WhatsApp (11) 96768-9098. Use o formulário acima e a mensagem já vai pronta.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores a gente passa no WhatsApp, de acordo com o que você quer fazer.</p></details>
+  <details><summary>Que dias e horários o salão abre?</summary><p>De segunda a sábado, das 8h às 18h. Domingo fechado.</p></details>
+  <details><summary>Onde fica?</summary><p>Rua Yolando Malozzi, 36, sala 3, Alvinópolis, Atibaia - SP.</p></details>
+  <details><summary>Posso levar uma referência de unha ou sobrancelha?</summary><p>Pode mandar a foto no WhatsApp antes de marcar. Pergunte no WhatsApp como fica.</p></details>
+</div></div></section>
+
+<section class="sec dark"><div class="wrap"><div class="in hor">
+  <div>
+    <div class="num"><i></i>07 · Horário e endereço</div>
+    <h2>Venha nos visitar</h2>
+    <address>Rua Yolando Malozzi, 36 - Sala 3<br>Alvinópolis, Atibaia - SP<br>CEP 12942-450</address>
+    <a data-btn class="btn" href="https://maps.google.com/?cid=10843006384061339222" target="_blank" rel="noopener">Abrir no mapa</a>
+  </div>
+  <table aria-label="Horário de funcionamento">
+    <tr><td>Segunda a sexta</td><td>8h às 18h</td></tr>
+    <tr><td>Sábado</td><td>8h às 18h</td></tr>
+    <tr><td>Domingo</td><td>Fechado</td></tr>
+  </table>
+</div></div></section>
+</main>
+<footer>Iza Prates Beauty · Atibaia - SP · (11) 96768-9098</footer>
+<a data-btn class="btn fixo" id="fixo" href="https://wa.me/5511967689098?text=Oi!%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar pelo WhatsApp</a>
+<script src="kit.js" defer></script>
+<script>
+(function(){var f=document.getElementById('fixo');function u(){f.classList.toggle('on',window.scrollY>700)}addEventListener('scroll',u,{passive:true});u()})();
+</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body>
+</html>
